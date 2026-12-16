@@ -1,0 +1,20 @@
+errors: 36 | with a python block: 36
+old sandbox outcome: {'NameError': 24, 'IndentationError': 9, 'ImportError': 2, 'ok': 1}
+become correct with the fixed sandbox: 15
+wrong answer equals a listed typical error: 4
+             errors  fixed
+skill                     
+N-ROUND           6      3
+N-MUL-MULTI       5      5
+F-MIXED           4      0
+U-MASS            4      1
+N-DIVREM          3      0
+F-REDUCE          2      0
+N-DIVTEST         2      2
+P-PCT             2      0
+U-TIME            2      1
+WORD-2            2      1
+N-DIV-MULTI       1      1
+MOTION            1      0
+D-MUL10           1      1
+EQ-ADD-SUB        1      0
